@@ -27,6 +27,29 @@ AcadMate is an AI-Powered Personalized Academic Advisement System that helps stu
 
 ### Architecture at a Glance
 
+```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {
+  'primaryColor': '#f2f2f2',
+  'primaryTextColor': '#000000',
+  'primaryBorderColor': '#333333',
+  'lineColor': '#444444',
+  'fontFamily': 'Segoe UI, Helvetica, Arial, sans-serif',
+  'fontSize': '16px'
+}}}%%
+flowchart LR
+    A["Student Data<br/>Sources"] --> B["Data Ingestion<br/>&amp; Storage"]
+    B --> C["AI Engine<br/>(Risk + Personalization)"]
+    C --> D["Risk Dashboard &amp;<br/>Advisement Interface"]
+    D --> E["Advisors &amp;<br/>Students"]
+    E -. Monitors Progress .-> A
+
+    classDef step fill:#f2f2f2,stroke:#333333,stroke-width:1.5px,color:#000000
+    classDef endpoint fill:#bfbfbf,stroke:#000000,stroke-width:2px,color:#000000
+
+    class A,B,C,D step
+    class E endpoint
+```
+
 ### Core Algorithms
 
 ### Diagrams
