@@ -21,6 +21,8 @@ AcadMate is an AI-Powered Personalized Academic Advisement System that helps stu
 | <img src="https://github.com/user-attachments/assets/dc8ce8ba-c31b-4a27-97d5-e42830c0b9be" width="150"><br>**Pragnan Chintu Gulivindala**<br>Tester| <img src="https://github.com/user-attachments/assets/fbda8042-9665-40b6-90c1-bbe1bafeb9a7" width="150"><br>**Liangxian Li**<br>Backend Devloper | <img src="images/photo9.png" width="150"><br>**Lyno Chihwehwete**<br>Frontend Devloper/LLM Devloper|
 |  | <img src="images/photo11.png" width="150"><br>**Saisai Hu**<br>Developer |  |
 
+***
+
 ## Project Design
 
 ### Architecture at a Glance
