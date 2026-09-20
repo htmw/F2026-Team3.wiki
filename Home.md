@@ -151,7 +151,7 @@ flowchart LR
 #### Retrospectives
 
 #### Team Working Agreement
-[Team Working Agreement PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Team%20Agremment/Team-Working-Agreement.pdf)
+[Team Working Agreement PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Team%20Agremment/Team-Working-Agreement.pdf) |   [![Download](https://img.shields.io/badge/Download-DOCX-blue?style=for-the-badge)](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Team%20Agremment/Team-Working-Agreement.pdf)
 
 ## Product Personas
 
