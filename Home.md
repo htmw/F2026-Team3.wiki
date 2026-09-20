@@ -1,105 +1,97 @@
-# AcadMate
+# Project Title
 
-## Overview
+## Project Description
 
-AcadMate is a student-focused academic companion designed to help users organize coursework, keep track of important deadlines, and stay informed about their academic responsibilities.
+## Team Members
 
-This page is the central project reference for the team. Update it as product decisions, technical choices, and release plans become final.
+## Project Design
 
-## Problem Statement
+### Architecture at a Glance
 
-Students often have course information spread across multiple systems, calendars, documents, and messaging channels. AcadMate aims to bring the most important academic tasks and reminders into one clear, manageable experience.
+### Core Algorithms
 
-## Goals
+### Diagrams
 
-- Make academic deadlines easy to capture and review.
-- Help students prioritize upcoming work.
-- Reduce the effort required to keep course information organized.
-- Provide a foundation that can grow with the team's validated user needs.
+#### Architecture Diagram
 
-## Intended Users
+#### Service Boundaries
 
-- Primary users: students managing one or more courses.
-- Secondary users: project stakeholders, instructors, or advisors who need visibility into the product's direction.
+#### ER Diagram
 
-## Planned Capabilities
+#### Context Diagram
 
-The following capabilities are the current planning baseline and should be confirmed through user research:
+#### Sequence Diagram
 
-- Course and assignment tracking.
-- Due-date and priority views.
-- Reminders for upcoming academic tasks.
-- A dashboard that summarizes current workload.
-- Search or filtering across courses and tasks.
+#### Worker Lifecycle Diagram
 
-## User Workflow
+### Languages and Tools
 
-1. Add or select a course.
-2. Record an assignment, exam, or other academic task.
-3. Set its due date, priority, and status.
-4. Review the dashboard to decide what to work on next.
-5. Mark work complete and keep the academic record current.
+#### Languages & Frameworks
 
-## Product Decisions To Confirm
+#### ML & Data Science
 
-- Which academic systems, if any, should AcadMate integrate with?
-- Should users sign in with institutional accounts, email, or both?
-- Which reminders are useful without becoming distracting?
-- What information must be private, and who can access it?
-- Which features belong in the first release?
+#### Databases & Infrastructure
 
-## Technical Notes
+#### UI
 
-Technical implementation details are not defined in the repository yet. Record decisions here as the application takes shape:
+#### Validation
 
-| Area | Decision |
-| --- | --- |
-| Frontend | TBD |
-| Backend | TBD |
-| Database | TBD |
-| Authentication | TBD |
-| Hosting | TBD |
-| Testing | TBD |
+#### Observability
 
-## Local Development
+#### Testing
 
-Setup instructions will be added when the application scaffold and development commands are committed.
+#### DevOps & CI/CD
 
-## Definition of Done
+#### Tools
 
-A feature is ready for review when it:
+## Final Artifacts
 
-- Solves a documented user need.
-- Has an agreed interaction and acceptance criteria.
-- Handles empty, loading, success, and error states where applicable.
-- Includes focused tests for important behavior.
-- Is documented here when it changes the product or technical workflow.
+### Application Manuals
 
-## Roadmap
+### Technical Paper
 
-### Discovery
+### Course Deliverables
 
-- Validate the primary student problems.
-- Identify the first-release user journey.
-- Define success metrics.
+#### Application Manuals
 
-### MVP
+##### User Manual
 
-- Build the core course and task workflow.
-- Add the primary workload view.
-- Add essential validation and reminders.
-- Test the workflow with representative students.
+##### Deployment Manual
 
-### Later
+##### Technical Paper
 
-- Evaluate integrations and importing.
-- Improve personalization and prioritization.
-- Review accessibility and mobile workflows.
+#### Presentations (Sprint Reviews)
 
-## Team Notes
+##### Sprint 0
 
-Use this section for decisions that affect multiple parts of the project. Include the date, decision, and owner.
+##### Sprint 1
 
-| Date | Decision | Owner |
-| --- | --- | --- |
-| 2026-09-20 | Created the initial AcadMate wiki page. | Team 3 |
+##### Sprint 2
+
+##### Sprint 3
+
+#### Sprint Burndown Charts and Completed Tasks
+
+#### Sprint Planning
+
+#### Retrospectives
+
+#### Team Working Agreement
+
+#### Architecture Diagrams
+
+##### Conceptual Diagram
+
+##### Sequence Diagram
+
+##### Class Diagram
+
+#### Additional Project Artifacts
+
+##### Product Personas
+
+##### User Stories w/ Acceptance Criteria
+
+##### Application Test Cases
+
+## Monorepo Structure
