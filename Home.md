@@ -79,7 +79,7 @@ flowchart LR
 ### Languages and Tools
 **Languages**
 
-| Logo | Language | Used For |
+| | Language | Used For |
 |---|---|---|
 | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) | Python | Backend APIs, ML models, data processing |
 | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) | JavaScript | Frontend scripting |
@@ -88,7 +88,7 @@ flowchart LR
 
 **Frontend**
 
-| Logo | Tool | Used For |
+|  | Tool | Used For |
 |---|---|---|
 | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) | React | Building reusable UI components |
 | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) | Next.js | Frontend framework, routing, and rendering |
@@ -96,20 +96,20 @@ flowchart LR
 
 **Backend**
 
-| Logo | Tool | Used For |
+| | Tool | Used For |
 |---|---|---|
 | ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) | FastAPI | REST API framework, authentication, business logic |
 | ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white) | Pydantic | Data validation for API requests/responses |
 
 **Database**
 
-| Logo | Tool | Used For |
+| | Tool | Used For |
 |---|---|---|
 | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) | PostgreSQL | Storing academic records, users, and interventions |
 
 **Machine Learning & AI**
 
-| Logo | Tool | Used For |
+| | Tool | Used For |
 |---|---|---|
 | ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) | scikit-learn | Training the academic-risk prediction models |
 | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) | Pandas | Data cleaning and feature engineering |
@@ -120,7 +120,7 @@ flowchart LR
 
 **Collaboration & DevOps**
 
-| Logo | Tool | Used For |
+| | Tool | Used For |
 |---|---|---|
 | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) | Git | Version control |
 | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) | GitHub | Code hosting, issues, pull requests, wiki |
@@ -131,7 +131,7 @@ flowchart LR
 
 **AI Coding & Writing Assistants**
 
-| Logo | Tool | Used For |
+| | Tool | Used For |
 |---|---|---|
 | ![Claude](https://img.shields.io/badge/Claude_AI-CC785C?style=for-the-badge&logo=claude&logoColor=white) | Claude AI | Drafting docs, code assistance, diagrams, and wiki content |
 | ![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white) | ChatGPT | Brainstorming, research support, and code assistance |
