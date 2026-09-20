@@ -51,6 +51,18 @@ flowchart LR
 ```
 
 ### Core Algorithms
+### Core Algorithms
+
+| Algorithm | Role | How It Works |
+|---|---|---|
+| **Risk Prediction Model** (scikit-learn) | Estimates an academic-support risk score for each student | Trains on historical grades, attendance, assignment completion, and LMS-engagement data to classify students into risk levels (e.g., low/medium/high), flagging those likely to need support |
+| **Explainable AI — SHAP** | Explains *why* a student received a given risk score | Computes each input feature's (e.g., attendance drop, missed assignments) contribution to the model's prediction, turning a black-box score into a ranked list of contributing factors |
+| **Early Warning System** | Detects declining performance before it becomes critical | Continuously monitors incoming academic signals and triggers an alert once a student's risk score or a key metric crosses a defined threshold |
+| **Recommendation Engine** | Maps identified needs to concrete next steps | Matches a student's risk factors and profile against a rules/ML-based catalog of interventions (tutoring, advising sessions, study resources) to suggest personalized actions |
+| **Degree Audit / Learning Path Planning** | Tracks progress toward degree requirements and plans next steps | Compares completed and in-progress coursework against program requirements to identify gaps and recommend an optimized course sequence |
+| **Conversational AI (LLM + RAG)** | Powers the AI advisor's Q&A | Retrieves relevant academic data and approved advising content, then grounds the LLM's response in that retrieved context so answers are accurate and student-specific rather than generic |
+| **Intervention Tracking** | Monitors whether recommended actions are followed and effective | Logs each advisor/student action taken, tracks outcomes over time, and feeds results back into the system to refine future recommendations |
+
 
 ### Diagrams
 
