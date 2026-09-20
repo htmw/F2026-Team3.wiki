@@ -1,7 +1,7 @@
 # AcadMate
 
 ***
-<img width="1269" height="851" alt="LOGO" src="https://github.com/user-attachments/assets/4bc0a02f-9661-4642-9e86-3e076b3facef" />
+<img width="100" height="100" alt="LOGO" src="https://github.com/user-attachments/assets/4bc0a02f-9661-4642-9e86-3e076b3facef" />
 ***
 
 ## Project Description 
