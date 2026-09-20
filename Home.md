@@ -18,8 +18,8 @@ AcadMate is an AI-Powered Personalized Academic Advisement System that helps stu
 |  |  |  |
 |:---:|:---:|:---:|
 | <img src="images/photo3.png" width="150"><br>**Tafadzwa Nhesvure**<br>Product Owner/ AI/ML Developer|<img src="images/photo4.png" width="150"><br>**Pranali Dukhande**<br>SrumMaster/ Backend Devloper | <img src="images/photo5.png" width="150"><br>**Datta Vardhan Reddy Kontham**<br>Database Manger |
-| <img src="https://github.com/user-attachments/assets/dc8ce8ba-c31b-4a27-97d5-e42830c0b9be" width="150"><br>**George**<br>Developer | <img src="https://github.com/user-attachments/assets/fbda8042-9665-40b6-90c1-bbe1bafeb9a7" width="150"><br>**Hannah**<br>Designer | <img src="images/photo9.png" width="150"><br>**Ian**<br>Tester |
-| <img src="images/photo10.png" width="150"><br>**Julia**<br>Writer | <img src="images/photo11.png" width="150"><br>**Kevin**<br>Developer | <img src="images/photo12.png" width="150"><br>**Lily**<br>Manager |
+| <img src="https://github.com/user-attachments/assets/dc8ce8ba-c31b-4a27-97d5-e42830c0b9be" width="150"><br>**Pragnan Chintu Gulivindala**<br>Tester| <img src="https://github.com/user-attachments/assets/fbda8042-9665-40b6-90c1-bbe1bafeb9a7" width="150"><br>**Liangxian Li**<br>Backend Devloper | <img src="images/photo9.png" width="150"><br>**Lyno Chihwehwete**<br>Frontend Devloper|
+| | <img src="images/photo11.png" width="150"><br>**Saisai Hu**<br>Developer |  |
 
 ## Project Design
 
