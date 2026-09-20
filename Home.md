@@ -26,7 +26,7 @@ AcadMate is an AI-Powered Personalized Academic Advisement System that helps stu
 ## Project Design
 
 ### Architecture at a Glance
-
+![AcadMate Architecture](https://github.com/htmw/F2026-Team3/wiki/images/architecture.png)
 ### Core Algorithms
 
 ### Diagrams
