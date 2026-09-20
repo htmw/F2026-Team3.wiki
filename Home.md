@@ -1,7 +1,12 @@
 # AcadMate
 
 ***
-<img width="100" height="100" alt="LOGO" src="https://github.com/user-attachments/assets/4bc0a02f-9661-4642-9e86-3e076b3facef" />
+<p align="center">
+  <img width="200" height="200" alt="LOGO"  src="https://github.com/user-attachments/assets/4bc0a02f-9661-4642-9e86-3e076b3facef" />
+<br>
+  <em>Team 3 – Fall 2026</em>
+</p>
+
 ***
 
 ## Project Description 
