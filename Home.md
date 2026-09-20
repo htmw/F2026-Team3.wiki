@@ -60,6 +60,8 @@ flowchart LR
 | **Collaboration** | GitHub | Hosts the codebase, manages issues/branches/pull requests, and stores project documentation via the wiki |
 | **DevOps** | Docker + CI/CD | Containerizes the application for consistent environments and automates testing/deployment pipelines |
 
+***
+
 ### Core Algorithms
 
 | Algorithm | Role | How It Works |
@@ -72,12 +74,69 @@ flowchart LR
 | **Conversational AI (LLM + RAG)** | Powers the AI advisor's Q&A | Retrieves relevant academic data and approved advising content, then grounds the LLM's response in that retrieved context so answers are accurate and student-specific rather than generic |
 | **Intervention Tracking** | Monitors whether recommended actions are followed and effective | Logs each advisor/student action taken, tracks outcomes over time, and feeds results back into the system to refine future recommendations |
 
-
-### Diagrams
-
-#### Architecture Diagram
+***
 
 ### Languages and Tools
+**Languages**
+
+| Logo | Language | Used For |
+|---|---|---|
+| ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) | Python | Backend APIs, ML models, data processing |
+| ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) | JavaScript | Frontend scripting |
+| ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) | TypeScript | Type-safe frontend development |
+| ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) | SQL | Database queries and schema design |
+
+**Frontend**
+
+| Logo | Tool | Used For |
+|---|---|---|
+| ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) | React | Building reusable UI components |
+| ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) | Next.js | Frontend framework, routing, and rendering |
+| ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white) | Tailwind CSS | Styling the dashboards |
+
+**Backend**
+
+| Logo | Tool | Used For |
+|---|---|---|
+| ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) | FastAPI | REST API framework, authentication, business logic |
+| ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white) | Pydantic | Data validation for API requests/responses |
+
+**Database**
+
+| Logo | Tool | Used For |
+|---|---|---|
+| ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) | PostgreSQL | Storing academic records, users, and interventions |
+
+**Machine Learning & AI**
+
+| Logo | Tool | Used For |
+|---|---|---|
+| ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) | scikit-learn | Training the academic-risk prediction models |
+| ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) | Pandas | Data cleaning and feature engineering |
+| ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) | NumPy | Numerical computation for ML pipelines |
+| ![SHAP](https://img.shields.io/badge/SHAP-8A2BE2?style=for-the-badge) | SHAP | Explaining model predictions (XAI) |
+| ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) | LangChain | Orchestrating the LLM + RAG conversational advisor |
+| ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white) | OpenAI / LLM API | Powers the conversational AI advisor |
+
+**Collaboration & DevOps**
+
+| Logo | Tool | Used For |
+|---|---|---|
+| ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) | Git | Version control |
+| ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) | GitHub | Code hosting, issues, pull requests, wiki |
+| ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) | Docker | Containerizing the application for consistent environments |
+| ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) | GitHub Actions | CI/CD — automated testing and deployment |
+| ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white) | Jira | Sprint planning, backlog, and task tracking |
+| ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white) | VS Code | Primary code editor |
+
+**AI Coding & Writing Assistants**
+
+| Logo | Tool | Used For |
+|---|---|---|
+| ![Claude](https://img.shields.io/badge/Claude_AI-CC785C?style=for-the-badge&logo=claude&logoColor=white) | Claude AI | Drafting docs, code assistance, diagrams, and wiki content |
+| ![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white) | ChatGPT | Brainstorming, research support, and code assistance |
+
+***
 
 ### Course Deliverables
 
