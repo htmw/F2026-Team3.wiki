@@ -49,8 +49,17 @@ flowchart LR
     class A,B,C,D step
     class E endpoint
 ```
+| Component | Technology | Purpose |
+|---|---|---|
+| **Frontend** | React / Next.js | Builds the Student, Advisor, and Administrator dashboards and handles client-side rendering and navigation |
+| **Backend** | Python / FastAPI | Serves REST APIs, handles authentication, and runs the core business logic connecting the frontend to data and AI services |
+| **Database** | PostgreSQL | Stores academic records, user accounts, and intervention history in a relational structure |
+| **Machine Learning** | scikit-learn | Trains and runs the risk-prediction models that classify students by academic-support risk |
+| **Explainability** | SHAP | Breaks down model predictions into feature-level contributions so risk scores can be explained to advisors and students |
+| **Conversational AI** | LLM + RAG | Powers the AI advisor's Q&A by retrieving relevant academic context and grounding generated answers in it |
+| **Collaboration** | GitHub | Hosts the codebase, manages issues/branches/pull requests, and stores project documentation via the wiki |
+| **DevOps** | Docker + CI/CD | Containerizes the application for consistent environments and automates testing/deployment pipelines |
 
-### Core Algorithms
 ### Core Algorithms
 
 | Algorithm | Role | How It Works |
