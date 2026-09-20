@@ -1,7 +1,7 @@
 # AcadMate
 
 ***
-
+<img width="1269" height="851" alt="LOGO" src="https://github.com/user-attachments/assets/4bc0a02f-9661-4642-9e86-3e076b3facef" />
 ***
 
 ## Project Description 
@@ -9,6 +9,8 @@
 AcadMate is an AI-Powered Personalized Academic Advisement System that helps students and academic advisors monitor academic progress, identify students who may need support, explain the factors contributing to academic risk, and provide personalized recommendations.
 
 ## Team Members
+<img width="683" height="905" alt="CHJINTU" src="https://github.com/user-attachments/assets/dc8ce8ba-c31b-4a27-97d5-e42830c0b9be" />
+<img width="810" height="1080" alt="LI" src="https://github.com/user-attachments/assets/fbda8042-9665-40b6-90c1-bbe1bafeb9a7" />
 
 ## Project Design
 
