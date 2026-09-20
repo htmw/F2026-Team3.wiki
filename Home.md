@@ -29,38 +29,46 @@ AcadMate is an AI-Powered Personalized Academic Advisement System that helps stu
 
 
 ```mermaid
-flowchart LR
-    subgraph SRC["Student Data Sources"]
+%%{init: {'theme': 'base', 'themeVariables': {
+  'primaryColor': '#f5f5f5',
+  'primaryTextColor': '#000000',
+  'primaryBorderColor': '#333333',
+  'lineColor': '#444444',
+  'fontFamily': 'Segoe UI, Helvetica, Arial, sans-serif',
+  'fontSize': '15px'
+}}}%%
+flowchart TB
+    subgraph SRC["STUDENT DATA SOURCES"]
         direction TB
-        LMS["LMS<br/>(Canvas/Blackboard)"]
-        SIS["SIS<br/>(Banner/PeopleSoft)"]
+        LMS["LMS<br/>(Canvas / Blackboard)"]
+        SIS["SIS<br/>(Banner / PeopleSoft)"]
         GB["Gradebook"]
         SV["Surveys"]
     end
 
-    ING["Data Ingestion<br/>& Pipeline"]
-    STORE[("Core Data Storage<br/>• Student Profiles<br/>• Academic History<br/>• Interaction Logs")]
+    ING["DATA INGESTION<br/>&amp; PIPELINE"]
+    STORE[("CORE DATA STORAGE<br/>• Student Profiles<br/>• Academic History<br/>• Interaction Logs")]
 
-    subgraph PAE["Predictive Analytics Engine (AI)"]
+    subgraph PAE["PREDICTIVE ANALYTICS ENGINE (AI)"]
         direction TB
         ML["Machine Learning Models"]
         RI["Risk Identification"]
         EWS["Early Warning System"]
     end
 
-    EXP["Explanation Module (AI)"]
+    EXP["EXPLANATION<br/>MODULE (AI)"]
 
-    subgraph PE["Personalization Engine (AI)"]
+    subgraph PE["PERSONALIZATION ENGINE (AI)"]
         direction TB
         RA["Recommendation Algorithms"]
         DAS["Degree Audit System"]
         LPP["Learning Path Planning"]
     end
 
-    DASH["Academic Risk<br/>Dashboard"]
-    ADV["Academic<br/>Advisors"]
-    AI_UI["Advisement<br/>Interface"]
-    STU["Students"]
+    DASH["ACADEMIC RISK<br/>DASHBOARD"]
+    ADV["ACADEMIC<br/>ADVISORS"]
+    AI_UI["ADVISEMENT<br/>INTERFACE"]
+    STU["STUDENTS"]
 
     LMS -- Feeds Data --> ING
     SIS -- Feeds Data --> ING
@@ -68,7 +76,6 @@ flowchart LR
     SV -- Feeds Data --> ING
 
     ING -- Processes --> STORE
-
     STORE -- Predicts Risk --> PAE
     STORE -- Processes --> PE
 
@@ -76,25 +83,28 @@ flowchart LR
     PAE -- Generates Explanations --> EXP
     EXP -- Generates Explanations --> DASH
     EXP -- Explanation of Risk Factors --> AI_UI
-
     PE -- Provides Recommendations --> AI_UI
 
     DASH -- Output --> ADV
     AI_UI -- Interacts --> STU
     ADV -- Interacts --> STU
+    STU -. Monitors Progress .-> ING
 
-    STU -- Monitors Progress --> ING
+    classDef source fill:#ffffff,stroke:#555555,stroke-width:1.5px,color:#000000
+    classDef pipeline fill:#e6e6e6,stroke:#333333,stroke-width:1.5px,color:#000000
+    classDef engine fill:#f2f2f2,stroke:#333333,stroke-width:1.5px,color:#000000
+    classDef output fill:#d9d9d9,stroke:#000000,stroke-width:2px,color:#000000
+    classDef person fill:#bfbfbf,stroke:#000000,stroke-width:2px,color:#000000
 
-    style SRC fill:#e8f2fb,stroke:#5b9bd5
-    style PAE fill:#e2f0d9,stroke:#70ad47
-    style PE fill:#e2f0d9,stroke:#70ad47
-    style ING fill:#c6e0f5,stroke:#5b9bd5
-    style STORE fill:#c6e0f5,stroke:#5b9bd5
-    style EXP fill:#fff2cc,stroke:#bf9000
-    style DASH fill:#fbe4c6,stroke:#e08e2b
-    style ADV fill:#fbe4c6,stroke:#e08e2b
-    style AI_UI fill:#fbe4c6,stroke:#e08e2b
-    style STU fill:#fbe4c6,stroke:#e08e2b
+    class LMS,SIS,GB,SV source
+    class ING,STORE pipeline
+    class ML,RI,EWS,RA,DAS,LPP,EXP engine
+    class DASH,AI_UI output
+    class ADV,STU person
+
+    style SRC fill:#fafafa,stroke:#555555,stroke-width:1.5px
+    style PAE fill:#fafafa,stroke:#555555,stroke-width:1.5px
+    style PE fill:#fafafa,stroke:#555555,stroke-width:1.5px
 ```
 
 ### Core Algorithms
