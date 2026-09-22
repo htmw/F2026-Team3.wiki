@@ -13,7 +13,7 @@
 
 AcadMate is an AI-Powered Personalized Academic Advisement System that helps students and academic advisors monitor academic progress, identify students who may need support, explain the factors contributing to academic risk, and provide personalized recommendations.
 
-[Project Description as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/project_description/Project_Description.pdf) | [Download Project Description as Word Document](https://github.com/htmw/F2026-Team1/raw/main/documents/project_description/Project_Description.docx)
+[Project Description as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Project-Description.pdf) | [Download Project Description as Word Document](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Github%20wiki%20page/Project-Description.docx)
 
 ## Team Members
 
