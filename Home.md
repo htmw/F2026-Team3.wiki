@@ -13,6 +13,8 @@
 
 AcadMate is an AI-Powered Personalized Academic Advisement System that helps students and academic advisors monitor academic progress, identify students who may need support, explain the factors contributing to academic risk, and provide personalized recommendations.
 
+[Project Description as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/project_description/Project_Description.pdf) | [Download Project Description as Word Document](https://github.com/htmw/F2026-Team1/raw/main/documents/project_description/Project_Description.docx)
+
 ## Team Members
 
 |  | <img src="https://github.com/user-attachments/assets/7adceb77-7149-42b7-b236-273dd0058a4f" width="150"><br>**Henry Wong**<br>Mentor |  |
@@ -138,17 +140,17 @@ flowchart LR
 
 ***
 
-### Course Deliverables
+## Course Deliverables
 
-#### Presentations (Sprint Reviews)
+### Presentations (Sprint Reviews)
 
-##### Sprint 0
+#### Sprint 0
 
-#### Sprint Burndown Charts and Completed Tasks
+### Sprint Burndown Charts and Completed Tasks
 
-#### Sprint Planning
+### Sprint Planning
 
-#### Retrospectives
+### Retrospectives
 
 #### Team Working Agreement
 [Team Working Agreement PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Team%20Agremment/Team-Working-Agreement.pdf) | [Download Team Working Agreement](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Team%20Agremment/Team-Working-Agreement.docx)
