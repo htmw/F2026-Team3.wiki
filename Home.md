@@ -142,18 +142,18 @@ flowchart LR
 
 ## Course Deliverables
 
-###Presentations (Sprint Reviews)
+## Presentations (Sprint Reviews)
 
-####Sprint 0
+### Sprint 0
 
-0a) [Watch Deliverable 1 Presentation Video](https://youtu.be/MKwnRQnzVYg) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_0/Sprint_0_Presentation.mp4)
-0b) [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/presentations/sprint_0/Sprint_0_Presentation.pdf) | [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_0/Sprint_0_Presentation.pptx)
+a) [Watch Deliverable 1 Presentation Video](https://youtu.be/yuWPDbfnWIQ) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_0/Sprint_0_Presentation.mp4) <br/>
+b) [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/presentations/sprint_0/Sprint_0_Presentation.pdf) | [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_0/Sprint_0_Presentation.pptx)
 
-##Sprint Burndown Charts and Completed Tasks
+## Sprint Burndown Charts and Completed Tasks
 
 [Sprint 0 Completed Tasks](https://github.com/htmw/F2026-Team1/blob/main/documents/completed_tasks/Sprint_0_Completed_Tasks.png)
 
-##Retrospectives
+## Retrospectives
 [Sprint 0 Retrospectives (recording)](https://youtu.be/F4Pk0zLH-Zc)
 
 #### Team Working Agreement
