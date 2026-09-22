@@ -142,15 +142,21 @@ flowchart LR
 
 ## Course Deliverables
 
-### Presentations (Sprint Reviews)
+###Presentations (Sprint Reviews)
 
-#### Sprint 0
+####Sprint 0
 
-### Sprint Burndown Charts and Completed Tasks
+0a) [Watch Deliverable 1 Presentation Video](https://youtu.be/MKwnRQnzVYg) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_0/Sprint_0_Presentation.mp4)
+0b) [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/presentations/sprint_0/Sprint_0_Presentation.pdf) | [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_0/Sprint_0_Presentation.pptx)
 
-### Sprint Planning
+##Sprint Burndown Charts and Completed Tasks
 
-### Retrospectives
+[Sprint 0 Completed Tasks](https://github.com/htmw/F2026-Team1/blob/main/documents/completed_tasks/Sprint_0_Completed_Tasks.png)
+Sprint Planning
+[Sprint 1 Planning (recording)](https://youtu.be/61R214jgo4o) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/sprint_planning/Sprint_1_Planning.mp4)
+
+##Retrospectives
+[Sprint 0 Retrospectives (recording)](https://youtu.be/F4Pk0zLH-Zc)
 
 #### Team Working Agreement
 [Team Working Agreement PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Team%20Agremment/Team-Working-Agreement.pdf) | [Download Team Working Agreement](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Team%20Agremment/Team-Working-Agreement.docx)
