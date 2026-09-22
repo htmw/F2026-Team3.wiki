@@ -2,9 +2,9 @@
 
 ***
 <p align="center">
-  <img width="250" height="200" alt="LOGO"  src="https://github.com/user-attachments/assets/4bc0a02f-9661-4642-9e86-3e076b3facef" />
-<br>
-  <em> AI-Powered Technology for Learning and Excellence</em>
+  <img width="300" alt="LOGO" src="https://github.com/user-attachments/assets/ff0e8b1e-05db-4391-a5ad-6f44e65026e1" />
+  <br>
+  <em>AI-Powered Technology for Learning and Excellence</em>
 </p>
 
 ***
