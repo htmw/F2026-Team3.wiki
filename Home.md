@@ -152,14 +152,13 @@ flowchart LR
 ##Sprint Burndown Charts and Completed Tasks
 
 [Sprint 0 Completed Tasks](https://github.com/htmw/F2026-Team1/blob/main/documents/completed_tasks/Sprint_0_Completed_Tasks.png)
-Sprint Planning
-[Sprint 1 Planning (recording)](https://youtu.be/61R214jgo4o) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/sprint_planning/Sprint_1_Planning.mp4)
 
 ##Retrospectives
 [Sprint 0 Retrospectives (recording)](https://youtu.be/F4Pk0zLH-Zc)
 
 #### Team Working Agreement
 [Team Working Agreement PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Team%20Agremment/Team-Working-Agreement.pdf) | [Download Team Working Agreement](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Team%20Agremment/Team-Working-Agreement.docx)
+
 ## Product Personas
 
 | Persona | Description | Goals | Challenges |
