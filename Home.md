@@ -156,11 +156,20 @@ b) [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/F2026
 
 ## Sprint Burndown Charts and Completed Tasks
 
-[Sprint 0 Completed Tasks](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/jira/Sprint0%20task%20completion.png)
+[Sprint 0 Completed Tasks](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/jira/Sprint0%20task%20completion.png)<br/>
 [Sprint 1 Burndown Chart](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/jira/Sprint0%20task%20completion.png)
 
 ## Retrospectives
-[Sprint 0 Retrospectives](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Retrospectives/sprint%200%20retrospective.png)
+[Sprint 0 Retrospectives](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Retrospectives/sprint%200%20retrospective.png) <br/>
+[Watch Sprint 1 Retrospective](https://) | [Download mp4 File](https://github.com/htmw/STARLABS/blob/main/Documents/Videos/Retrospectives/KneeVision%20-%20Sprint%201%20Retrospective.mp4)
+
+## Sprint Planning
+[Watch Sprint 1 Planning Video](https://) | [Download mp4 File](https://github.com/htmw/STARLABS/blob/main/Documents/Videos/Planning/KneeVision%20-%20Sprint%201%20Planning.mp4)<br/>
+[Watch Sprint 2 Planning Video](https://) | [Download mp4/zip File](https://github.com/htmw/STARLABS/blob/main/Documents/Videos/Planning/KneeVision%20-%20Sprint%202%20Planning.mp4)
+
+##Product User Stories and Acceptance Criteria
+
+##Application Test Cases
 
 ## Team Working Agreement
 [Team Working Agreement PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Team%20Agremment/Team-Working-Agreement.pdf) | [Download Team Working Agreement](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Team%20Agremment/Team-Working-Agreement.docx)
