@@ -143,7 +143,6 @@ flowchart LR
 # Diagrams
 ## Architecture Diagram
 
-flowchart TB
     subgraph USERS["👥 Users"]
         direction LR
         U1(["🎓 Student"])
