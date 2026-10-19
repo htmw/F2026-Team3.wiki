@@ -143,99 +143,22 @@ flowchart LR
 # Diagrams
 ## Architecture Diagram
 
-    subgraph USERS["👥 Users"]
-        direction LR
-        U1(["🎓 Student"])
-        U2(["🧑‍🏫 Advisor"])
-        U3(["🛠️ Admin"])
-    end
+```mermaid
+flowchart TB
+    U["Users<br/>Student, Advisor, Admin"]
+    F["Frontend<br/>React + Vite + Tailwind"]
+    B["Backend<br/>FastAPI"]
+    D[("PostgreSQL<br/>Database")]
+    AI["Claude AI<br/>AI advisor"]
+    M["Email<br/>SMTP"]
 
-    subgraph FE["🖥️ Frontend · React 19 + Vite 8 + Tailwind 4"]
-        direction TB
-        F1["App.jsx routes<br/>RequireRole · AuthContext"]
-        F2["AppShell + Sidebar<br/>config/nav.js"]
-        subgraph PAGES["Pages"]
-            direction LR
-            P1["Student<br/>Dashboard · Courses · Degree plan<br/>AI advisor · Schedule · Assignments<br/>Messages · Book meeting · Settings"]
-            P2["Admin<br/>Overview · Users · Advisors · Catalog<br/>AI settings · Integrations · Audit log · Settings"]
-            P3["Advisor<br/>placeholders"]
-        end
-        F3["lib/api.js · useApi.js<br/>cookie credentials · error envelope"]
-        F1 --> F2 --> PAGES --> F3
-    end
+    U -->|uses browser| F
+    F -->|REST API /api/v1| B
+    B -->|SQLAlchemy| D
+    B --> AI
+    B --> M
+```
 
-    subgraph BE["⚙️ Backend · FastAPI /api/v1"]
-        direction TB
-        B1["main.py<br/>CORS · error handlers · lifespan"]
-        B2["routers/<br/>auth · users · students · courses · student_ai<br/>assignments · calendar_feed · conversations<br/>staff · meetings · admin · admin_ai<br/>admin_catalog · admin_integrations"]
-        B3["services/<br/>dashboard · degree_audit · plan · calendar<br/>assignments · messages · meetings<br/>admin_* · catalog · integrations · imports"]
-        B4["services/ai/<br/>guard → context → Claude / rules → plans.validate"]
-        B5["shared<br/>audit · messages.notify · mailer<br/>catalog · academics · settings"]
-        B6["core/<br/>config · deps (auth) · errors · security · time"]
-        B7["schemas/<br/>Pydantic ApiModel"]
-        B8["models.py · database.py<br/>SQLAlchemy 2 · 39 tables"]
-        B1 --> B2
-        B2 --> B3
-        B2 -.-> B7
-        B3 --> B4
-        B3 --> B5
-        B2 -.-> B6
-        B3 --> B8
-    end
-
-    subgraph DATA["🗄️ Data"]
-        D1[("PostgreSQL · Docker :5433<br/>acadmate · acadmate_test")]
-    end
-
-    subgraph JOBS["⏱️ Scripts"]
-        J1["send_reminders.py"]
-        J2["prune.py"]
-        J3["reset_db.py · seed_data.py"]
-    end
-
-    subgraph EXT["🌐 External services"]
-        direction LR
-        X1["Anthropic API<br/>Claude Opus 5.5"]
-        X2["SMTP mail"]
-        X3["Google / Microsoft OAuth"]
-        X4["Calendar apps (.ics)"]
-        X5["SIS CSV · reporting tools"]
-    end
-
-    U1 & U2 & U3 -- "HTTPS" --> F1
-    F3 -- "JSON · session cookie<br/>Vite proxy /api → :8000" --> B1
-    B8 --> D1
-    J1 & J2 --> B3
-    J3 --> B8
-    B4 -- "only with API key" --> X1
-    B5 -- "after commit" --> X2
-    B3 -- "OAuth connect" --> X3
-    B2 -- "serves .ics feed" --> X4
-    B2 -- "CSV import · API keys" --> X5
-
-    classDef users fill:#fde68a,stroke:#b45309,color:#1f2937
-    classDef fe fill:#dbeafe,stroke:#1d4ed8,color:#1e3a8a
-    classDef be fill:#dcfce7,stroke:#15803d,color:#14532d
-    classDef ai fill:#ede9fe,stroke:#6d28d9,color:#3b0764
-    classDef data fill:#fee2e2,stroke:#b91c1c,color:#7f1d1d
-    classDef ext fill:#f3f4f6,stroke:#4b5563,color:#111827
-    classDef jobs fill:#fef3c7,stroke:#a16207,color:#422006
-
-    class U1,U2,U3 users
-    class F1,F2,F3,P1,P2,P3 fe
-    class B1,B2,B3,B5,B6,B7,B8 be
-    class B4 ai
-    class D1 data
-    class X1,X2,X3,X4,X5 ext
-    class J1,J2,J3 jobs
-
-    style USERS fill:#fffbeb,stroke:#b45309
-    style FE fill:#eff6ff,stroke:#1d4ed8
-    style PAGES fill:#f8fafc,stroke:#93c5fd
-    style BE fill:#f0fdf4,stroke:#15803d
-    style DATA fill:#fef2f2,stroke:#b91c1c
-    style JOBS fill:#fffbeb,stroke:#a16207
-    style EXT fill:#f9fafb,stroke:#4b5563
 
 
   <br/>
