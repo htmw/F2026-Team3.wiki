@@ -143,7 +143,6 @@ flowchart LR
 # Diagrams
 ## Architecture Diagram
 
-%%{init: {"theme": "base", "themeVariables": {"fontFamily": "Arial", "fontSize": "14px", "lineColor": "#5b6573"}}}%%
 flowchart TB
     subgraph USERS["👥 Users"]
         direction LR
