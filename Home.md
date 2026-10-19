@@ -144,10 +144,793 @@ flowchart LR
 ## Architecture Diagram
 
 <img width="300" alt="Architecture " src="https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_Architecture.png" />
-  <br>
+  <br/>
 ## ER Diagram
-<img width="300" alt="er" src="https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_ER_Diagram.png" />
-  <br>
+
+| Notation | Meaning |
+|---|---|
+| `PK` / `FK` / `UK` | Primary key / foreign key / unique column |
+| `parent \|\|--o{ child` | One parent row has zero or more child rows (FK is required) |
+| `parent \|o--o{ child` | Same, but the FK is optional (nullable) |
+| `parent \|\|--o\| child` | One-to-one: the child's FK is unique or its primary key |
+| Relationship label | The foreign-key column on the child table |
+| Quoted text after a column | Allowed enum values |
+
+## 1. Full schema (keys only)
+
+All tables with their primary, foreign and unique keys. The domain diagrams below show every column.
+
+```mermaid
+erDiagram
+    users ||--o{ advisor_availability : "staff_user_id"
+    users ||--o| advisors : "user_id"
+    users |o--o{ api_keys : "created_by"
+    users |o--o{ audit_events : "actor_id"
+    users ||--o{ auth_tokens : "user_id"
+    users |o--o{ catalog_drafts : "created_by"
+    users |o--o{ conversations : "created_by"
+    courses ||--o{ course_offerings : "course_id"
+    terms ||--o{ course_offerings : "term_id"
+    courses ||--o{ course_prerequisites : "course_id"
+    courses ||--o{ course_prerequisites : "prerequisite_id"
+    courses ||--o{ course_sections : "course_id"
+    terms ||--o{ course_sections : "term_id"
+    users |o--o{ course_sections : "instructor_user_id"
+    users |o--o{ import_jobs : "actor_id"
+    integrations ||--o{ integration_events : "integration_id"
+    programs ||--o{ program_requirements : "program_id"
+    users ||--o{ sessions : "user_id"
+    users ||--o| students : "user_id"
+    programs ||--o{ students : "program_id"
+    terms |o--o{ students : "start_term_id"
+    users |o--o{ system_settings : "updated_by"
+    users ||--o| user_preferences : "user_id"
+    students ||--o| advisor_student_assignments : "student_id"
+    advisors ||--o{ advisor_student_assignments : "advisor_id"
+    students ||--o{ ai_threads : "student_id"
+    students ||--o{ approval_requests : "student_id"
+    advisors |o--o{ approval_requests : "advisor_id"
+    terms |o--o{ approval_requests : "term_id"
+    users |o--o{ approval_requests : "decided_by"
+    students ||--o| calendar_feeds : "student_id"
+    conversations ||--o{ conversation_participants : "conversation_id"
+    users ||--o{ conversation_participants : "user_id"
+    students ||--o{ enrollments : "student_id"
+    courses ||--o{ enrollments : "course_id"
+    course_sections |o--o{ enrollments : "section_id"
+    students ||--o{ events : "student_id"
+    students ||--o{ meetings : "student_id"
+    advisors |o--o{ meetings : "advisor_id"
+    users ||--o{ meetings : "staff_user_id"
+    conversations ||--o{ messages : "conversation_id"
+    users |o--o{ messages : "sender_id"
+    students ||--o{ plan_items : "student_id"
+    courses ||--o{ plan_items : "course_id"
+    terms ||--o{ plan_items : "term_id"
+    students ||--o{ study_sessions : "student_id"
+    ai_threads ||--o{ ai_messages : "thread_id"
+    enrollments ||--o{ grade_items : "enrollment_id"
+    ai_messages |o--o{ ai_flags : "message_id"
+    students |o--o{ ai_flags : "student_id"
+    users |o--o{ ai_flags : "resolved_by"
+    course_sections |o--o{ assignments : "section_id"
+    programs |o--o{ assignments : "program_id"
+    grade_items |o--o{ assignments : "grade_item_id"
+    assignments ||--o{ assignment_submissions : "assignment_id"
+    students ||--o{ assignment_submissions : "student_id"
+
+    users {
+        int user_id PK
+        string email UK
+        string google_sub UK
+    }
+    students {
+        int student_id PK
+        int user_id FK, UK
+        string email UK
+        string student_number UK
+        int program_id FK
+        int start_term_id FK
+    }
+    advisors {
+        int advisor_id PK
+        int user_id FK, UK
+    }
+    advisor_student_assignments {
+        int student_id PK, FK
+        int advisor_id FK
+    }
+    sessions {
+        int id PK
+        int user_id FK
+        string token_hash UK
+    }
+    auth_tokens {
+        int id PK
+        int user_id FK
+        string token_hash UK
+    }
+    login_attempts {
+        int id PK
+    }
+    user_preferences {
+        int user_id PK, FK
+    }
+    programs {
+        int program_id PK
+    }
+    program_requirements {
+        int requirement_id PK
+        int program_id FK
+    }
+    courses {
+        int course_id PK
+        string course_code UK
+    }
+    course_prerequisites {
+        int course_id PK, FK
+        int prerequisite_id PK, FK
+    }
+    course_offerings {
+        int course_id PK, FK
+        int term_id PK, FK
+    }
+    catalog_drafts {
+        int id PK
+        int created_by FK
+    }
+    terms {
+        int id PK
+        string name UK
+    }
+    course_sections {
+        int id PK
+        int course_id FK
+        int term_id FK
+        int instructor_user_id FK
+    }
+    enrollments {
+        int enrollment_id PK
+        int student_id FK
+        int course_id FK
+        int section_id FK
+    }
+    grade_items {
+        int id PK
+        int enrollment_id FK
+    }
+    study_sessions {
+        int id PK
+        int student_id FK
+    }
+    plan_items {
+        int id PK
+        int student_id FK
+        int course_id FK
+        int term_id FK
+    }
+    approval_requests {
+        int id PK
+        int student_id FK
+        int advisor_id FK
+        int term_id FK
+        int decided_by FK
+    }
+    assignments {
+        int id PK
+        int section_id FK
+        int program_id FK
+        int grade_item_id FK
+    }
+    assignment_submissions {
+        int id PK
+        int assignment_id FK
+        int student_id FK
+    }
+    conversations {
+        int id PK
+        int created_by FK
+    }
+    conversation_participants {
+        int conversation_id PK, FK
+        int user_id PK, FK
+    }
+    messages {
+        int id PK
+        int conversation_id FK
+        int sender_id FK
+    }
+    meetings {
+        int id PK
+        int student_id FK
+        int advisor_id FK
+        int staff_user_id FK
+    }
+    advisor_availability {
+        int id PK
+        int staff_user_id FK
+    }
+    events {
+        int id PK
+        int student_id FK
+    }
+    calendar_feeds {
+        int student_id PK, FK
+        string token_hash UK
+    }
+    ai_threads {
+        int id PK
+        int student_id FK
+    }
+    ai_messages {
+        int id PK
+        int thread_id FK
+    }
+    ai_flags {
+        int id PK
+        int message_id FK
+        int student_id FK
+        int resolved_by FK
+    }
+    system_settings {
+        string key PK
+        int updated_by FK
+    }
+    audit_events {
+        bigint id PK
+        int actor_id FK
+    }
+    integrations {
+        string id PK
+    }
+    integration_events {
+        int id PK
+        string integration_id FK
+    }
+    import_jobs {
+        int id PK
+        int actor_id FK
+    }
+    api_keys {
+        int id PK
+        string key_hash UK
+        int created_by FK
+    }
+```
+
+## 2. Identity & access
+
+Who can sign in, their role profiles, sessions and preferences. Tables from other domains appear as plain boxes when they are referenced.
+
+```mermaid
+erDiagram
+    users ||--o| advisors : "user_id"
+    users ||--o{ auth_tokens : "user_id"
+    users ||--o{ sessions : "user_id"
+    users ||--o| students : "user_id"
+    programs ||--o{ students : "program_id"
+    terms |o--o{ students : "start_term_id"
+    users ||--o| user_preferences : "user_id"
+    students ||--o| advisor_student_assignments : "student_id"
+    advisors ||--o{ advisor_student_assignments : "advisor_id"
+
+    users {
+        int user_id PK
+        string name
+        string first_name
+        string last_name
+        string preferred_name
+        string email UK
+        string password_hash
+        enum role "student | advisor | admin"
+        bool is_active
+        string totp_secret
+        bool mfa_enabled
+        string google_sub UK
+        string title
+        bool is_support
+        bool bookable
+        string helps_with
+        datetime created_at
+        datetime last_login_at
+    }
+    students {
+        int student_id PK
+        int user_id FK, UK
+        string name
+        string email UK
+        string student_number UK
+        int program_id FK
+        string expected_graduation
+        int start_term_id FK
+        string goal
+        decimal study_goal_hours
+    }
+    advisors {
+        int advisor_id PK
+        int user_id FK, UK
+        int capacity
+        string department
+    }
+    advisor_student_assignments {
+        int student_id PK, FK
+        int advisor_id FK
+        datetime updated_at
+    }
+    sessions {
+        int id PK
+        int user_id FK
+        string token_hash UK
+        datetime created_at
+        datetime expires_at
+        datetime revoked_at
+        bool remember
+        string ip
+        string user_agent
+    }
+    auth_tokens {
+        int id PK
+        int user_id FK
+        string token_hash UK
+        enum purpose "reset | invite"
+        datetime expires_at
+        datetime used_at
+        datetime created_at
+    }
+    login_attempts {
+        int id PK
+        string email
+        string ip
+        enum kind "login | reset"
+        bool success
+        datetime at
+    }
+    user_preferences {
+        int user_id PK, FK
+        json data
+        datetime updated_at
+    }
+```
+
+## 3. Academic catalog & records
+
+Programs, the published catalog, terms, sections, enrollments and grades. Tables from other domains appear as plain boxes when they are referenced.
+
+```mermaid
+erDiagram
+    users |o--o{ catalog_drafts : "created_by"
+    courses ||--o{ course_offerings : "course_id"
+    terms ||--o{ course_offerings : "term_id"
+    courses ||--o{ course_prerequisites : "course_id"
+    courses ||--o{ course_prerequisites : "prerequisite_id"
+    courses ||--o{ course_sections : "course_id"
+    terms ||--o{ course_sections : "term_id"
+    users |o--o{ course_sections : "instructor_user_id"
+    programs ||--o{ program_requirements : "program_id"
+    students ||--o{ enrollments : "student_id"
+    courses ||--o{ enrollments : "course_id"
+    course_sections |o--o{ enrollments : "section_id"
+    students ||--o{ study_sessions : "student_id"
+    enrollments ||--o{ grade_items : "enrollment_id"
+
+    programs {
+        int program_id PK
+        string program_name
+        decimal total_required_credits
+        string catalog_year
+    }
+    program_requirements {
+        int requirement_id PK
+        int program_id FK
+        string group_name
+        decimal required_credits
+        int required_courses
+        int credits_per_course
+        int sort
+        array eligible_courses_ids
+        bool requires_approval
+    }
+    courses {
+        int course_id PK
+        string course_code UK
+        string course_name
+        decimal credits
+        enum type "Foundation | Core | Elective | Capstone"
+        text description
+        bool is_active
+    }
+    course_prerequisites {
+        int course_id PK, FK
+        int prerequisite_id PK, FK
+    }
+    course_offerings {
+        int course_id PK, FK
+        int term_id PK, FK
+    }
+    catalog_drafts {
+        int id PK
+        enum entity "course | requirements | term"
+        string entity_key
+        json data
+        int created_by FK
+        datetime updated_at
+    }
+    terms {
+        int id PK
+        string name UK
+        enum season "Spring | Summer | Fall"
+        int year
+        date start_date
+        date end_date
+        date registration_opens
+        date last_add
+        date last_drop
+    }
+    course_sections {
+        int id PK
+        int course_id FK
+        int term_id FK
+        string instructor_name
+        int instructor_user_id FK
+        string meeting_days
+        time start_time
+        time end_time
+        string room
+        string site_url
+        string office_hours
+        string office_day
+        time office_start
+        time office_end
+        int capacity
+    }
+    enrollments {
+        int enrollment_id PK
+        int student_id FK
+        int course_id FK
+        string term
+        enum status "in_progress | completed | failed | withdrawn"
+        string grade
+        decimal grade_points
+        int section_id FK
+        int progress_pct
+        int absences
+        int sessions_held
+    }
+    grade_items {
+        int id PK
+        int enrollment_id FK
+        string label
+        decimal weight
+        decimal score
+        date due_date
+        string status_text
+        int sort
+    }
+    study_sessions {
+        int id PK
+        int student_id FK
+        date day
+        decimal hours
+    }
+```
+
+## 4. Planning & coursework
+
+Degree-plan items, advisor approvals, assignments and submissions. Tables from other domains appear as plain boxes when they are referenced.
+
+```mermaid
+erDiagram
+    students ||--o{ approval_requests : "student_id"
+    advisors |o--o{ approval_requests : "advisor_id"
+    terms |o--o{ approval_requests : "term_id"
+    users |o--o{ approval_requests : "decided_by"
+    students ||--o{ plan_items : "student_id"
+    courses ||--o{ plan_items : "course_id"
+    terms ||--o{ plan_items : "term_id"
+    course_sections |o--o{ assignments : "section_id"
+    programs |o--o{ assignments : "program_id"
+    grade_items |o--o{ assignments : "grade_item_id"
+    assignments ||--o{ assignment_submissions : "assignment_id"
+    students ||--o{ assignment_submissions : "student_id"
+
+    plan_items {
+        int id PK
+        int student_id FK
+        int course_id FK
+        int term_id FK
+        enum status
+        string note
+        enum source "student | ai | advisor"
+        datetime created_at
+    }
+    approval_requests {
+        int id PK
+        int student_id FK
+        int advisor_id FK
+        enum type "plan | form | overload | swap | other"
+        string title
+        int term_id FK
+        json payload
+        json precheck
+        enum status "pending | approved | changes_requested | withdrawn"
+        text comment
+        datetime decided_at
+        int decided_by FK
+        datetime created_at
+    }
+    assignments {
+        int id PK
+        int section_id FK
+        int program_id FK
+        string title
+        string short_title
+        enum type "Individual | Team | Form"
+        datetime due_at
+        string weight_text
+        text description
+        json default_steps
+        string submission_url
+        int grade_item_id FK
+    }
+    assignment_submissions {
+        int id PK
+        int assignment_id FK
+        int student_id FK
+        enum status "todo | in_progress | submitted | graded"
+        json steps_done
+        datetime submitted_at
+        decimal score
+        string score_text
+        json form_fields
+        text feedback
+    }
+```
+
+## 5. Communication & scheduling
+
+Conversations, meetings, booking windows, personal events and calendar feeds. Tables from other domains appear as plain boxes when they are referenced.
+
+```mermaid
+erDiagram
+    users ||--o{ advisor_availability : "staff_user_id"
+    users |o--o{ conversations : "created_by"
+    students ||--o| calendar_feeds : "student_id"
+    conversations ||--o{ conversation_participants : "conversation_id"
+    users ||--o{ conversation_participants : "user_id"
+    students ||--o{ events : "student_id"
+    students ||--o{ meetings : "student_id"
+    advisors |o--o{ meetings : "advisor_id"
+    users ||--o{ meetings : "staff_user_id"
+    conversations ||--o{ messages : "conversation_id"
+    users |o--o{ messages : "sender_id"
+
+    conversations {
+        int id PK
+        enum kind "direct | group | system"
+        string title
+        int created_by FK
+        datetime created_at
+        datetime last_message_at
+    }
+    conversation_participants {
+        int conversation_id PK, FK
+        int user_id PK, FK
+        datetime last_read_at
+        datetime joined_at
+    }
+    messages {
+        int id PK
+        int conversation_id FK
+        int sender_id FK
+        text text
+        datetime created_at
+    }
+    meetings {
+        int id PK
+        int student_id FK
+        int advisor_id FK
+        int staff_user_id FK
+        datetime starts_at
+        datetime ends_at
+        enum format "in_person | online"
+        string location
+        string video_url
+        string topic
+        string note
+        bool attach_plan
+        enum status
+        datetime proposed_starts_at
+        text advisor_notes
+        datetime reminded_at
+        datetime created_at
+        datetime updated_at
+    }
+    advisor_availability {
+        int id PK
+        int staff_user_id FK
+        int weekday
+        time start_time
+        time end_time
+        enum kind "booking | office_hours"
+        string location
+    }
+    events {
+        int id PK
+        int student_id FK
+        string title
+        enum type "Study | Team | Office hours | Advising | Class"
+        date date
+        time start_time
+        time end_time
+        string location
+        string note
+        int reminder_minutes
+        enum source "student | ai"
+        datetime created_at
+    }
+    calendar_feeds {
+        int student_id PK, FK
+        string token_hash UK
+        int version
+        datetime created_at
+    }
+```
+
+## 6. AI advisor & platform
+
+AI threads and flags, settings, audit log, integrations, imports and API keys. Tables from other domains appear as plain boxes when they are referenced.
+
+```mermaid
+erDiagram
+    users |o--o{ api_keys : "created_by"
+    users |o--o{ audit_events : "actor_id"
+    users |o--o{ import_jobs : "actor_id"
+    integrations ||--o{ integration_events : "integration_id"
+    users |o--o{ system_settings : "updated_by"
+    students ||--o{ ai_threads : "student_id"
+    ai_threads ||--o{ ai_messages : "thread_id"
+    ai_messages |o--o{ ai_flags : "message_id"
+    students |o--o{ ai_flags : "student_id"
+    users |o--o{ ai_flags : "resolved_by"
+
+    ai_threads {
+        int id PK
+        int student_id FK
+        string title
+        datetime created_at
+        datetime updated_at
+    }
+    ai_messages {
+        int id PK
+        int thread_id FK
+        enum role "user | assistant"
+        enum kind "answer | handoff | limit"
+        text text
+        json payload
+        string engine
+        int rating
+        datetime created_at
+        int input_tokens
+        int output_tokens
+    }
+    ai_flags {
+        int id PK
+        int message_id FK
+        int student_id FK
+        text question
+        text answer
+        text issue
+        enum source "student | advisor | auto"
+        enum status "Open | Resolved | Dismissed"
+        int resolved_by FK
+        datetime resolved_at
+        datetime created_at
+    }
+    system_settings {
+        string key PK
+        json value
+        datetime updated_at
+        int updated_by FK
+    }
+    audit_events {
+        bigint id PK
+        datetime at
+        int actor_id FK
+        string actor_label
+        enum actor_role "Admin | Advisor | Student | System"
+        string action
+        string summary
+        string target_type
+        string target_id
+        json changes
+        string ip
+        enum result "success | failed"
+        string error
+    }
+    integrations {
+        string id PK
+        bool enabled
+        json config
+        datetime last_sync_at
+        text last_error
+        datetime updated_at
+    }
+    integration_events {
+        int id PK
+        string integration_id FK
+        string text
+        datetime created_at
+    }
+    import_jobs {
+        int id PK
+        enum type "courses | enrollments | grades"
+        string filename
+        text body
+        int created
+        int updated
+        json skipped
+        int actor_id FK
+        datetime created_at
+    }
+    api_keys {
+        int id PK
+        string name
+        string key_hash UK
+        string last4
+        string scope
+        int created_by FK
+        datetime created_at
+        datetime last_used_at
+        datetime revoked_at
+    }
+```
+
+## 7. Table reference
+
+| Domain | Table | Purpose | Spec |
+|---|---|---|---|
+| Identity & access | `users` | Every account (student, advisor, admin) with role, status and login fields | 02, 31 |
+| Identity & access | `students` | Student profile: program, student number, expected graduation | 10 |
+| Identity & access | `advisors` | Advisor profile: department and advisee capacity | 32 |
+| Identity & access | `advisor_student_assignments` | Each student's one assigned advisor | 31, 32 |
+| Identity & access | `sessions` | Cookie sessions (only the SHA-256 of the token is stored) | 02 |
+| Identity & access | `auth_tokens` | Password-reset and invite links (hashed) | 02 |
+| Identity & access | `login_attempts` | Sign-in attempts for rate limiting | 02 |
+| Identity & access | `user_preferences` | Per-user preference JSON (privacy, notifications, bookings) | 17 |
+| Academic catalog & records | `programs` | Degree programs and total required credits | 33 |
+| Academic catalog & records | `program_requirements` | Requirement groups of a program with eligible courses | 12, 33 |
+| Academic catalog & records | `courses` | Course catalog | 33 |
+| Academic catalog & records | `course_prerequisites` | Course → prerequisite course pairs | 33 |
+| Academic catalog & records | `course_offerings` | Which course is offered in which term (the only source of 'offered') | 33 |
+| Academic catalog & records | `catalog_drafts` | Unpublished catalog edits, applied together on publish | 33 |
+| Academic catalog & records | `terms` | Academic terms with registration and add/drop dates | 33 |
+| Academic catalog & records | `course_sections` | Scheduled sections: days, times, room, instructor, office hours | 11, 14 |
+| Academic catalog & records | `enrollments` | A student's course record with status and grade | 11 |
+| Academic catalog & records | `grade_items` | Graded components of an enrollment (weight, score) | 11 |
+| Academic catalog & records | `study_sessions` | Logged study hours per day | 10 |
+| Planning & coursework | `plan_items` | Courses planned for future terms | 12 |
+| Planning & coursework | `approval_requests` | Plan and form requests sent to the advisor | 12, 15 |
+| Planning & coursework | `assignments` | Section coursework and program advising items (forms) | 15 |
+| Planning & coursework | `assignment_submissions` | A student's progress and submission for an assignment | 15 |
+| Communication & scheduling | `conversations` | Direct, group and system conversations | 16 |
+| Communication & scheduling | `conversation_participants` | Members of a conversation with last-read time | 16 |
+| Communication & scheduling | `messages` | Messages in a conversation | 16 |
+| Communication & scheduling | `meetings` | Booked meetings between a student and a staff member | 18 |
+| Communication & scheduling | `advisor_availability` | Staff booking windows and office hours | 18 |
+| Communication & scheduling | `events` | Students' personal calendar events | 14 |
+| Communication & scheduling | `calendar_feeds` | Private .ics feed token per student (hashed, versioned) | 14 |
+| AI advisor & platform | `ai_threads` | AI advisor conversation threads | 13 |
+| AI advisor & platform | `ai_messages` | Questions and answers in a thread, with engine and rating | 13 |
+| AI advisor & platform | `ai_flags` | Reported or auto-flagged AI answers for admin review | 13, 34 |
+| AI advisor & platform | `system_settings` | Institution, security, retention, branding and AI settings (JSON by key) | 34, 37 |
+| AI advisor & platform | `audit_events` | Audit log of every change and sign-in | 36 |
+| AI advisor & platform | `integrations` | CSV, mail and calendar integrations and their status | 35 |
+| AI advisor & platform | `integration_events` | Recent activity per integration | 35 |
+| AI advisor & platform | `import_jobs` | CSV imports (courses, enrollments, grades) and their results | 35 |
+| AI advisor & platform | `api_keys` | Reporting API keys (sha256 + last 4 only) | 35 |
+
+
+
 
 ## Course Deliverables
 
