@@ -168,12 +168,12 @@ b) [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/F2026
 [Watch Sprint 2 Planning Video](https://) | [Download mp4/zip File](https://github.com/htmw/STARLABS/blob/main/Documents/Videos/Planning/KneeVision%20-%20Sprint%202%20Planning.mp4)
 
 # Product User Stories and Acceptance Criteria
-***
 
+[View Sprint 1 User Stories as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_User_Stories_13.pdf) | [Download as Excel Workbook](https://github.com/htmw/STARLABS/blob/main/Documents/User_Stories/Sprint1_UserStories.xlsx)
 
 # Application Test Cases
-***
 
+[View Test Cases as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_Test_Cases_15.pdf) | [Download as Excel Workbook](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Github%20wiki%20page/Acadmate_User_Stories_13.xlsx)
 
 ## Team Working Agreement
 [Team Working Agreement PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Team%20Agremment/Team-Working-Agreement.pdf) | [Download Team Working Agreement](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Team%20Agremment/Team-Working-Agreement.docx)
