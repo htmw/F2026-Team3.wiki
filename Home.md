@@ -140,6 +140,15 @@ flowchart LR
 
 ***
 
+# Diagrams
+## Architecture Diagram
+
+<img width="300" alt="Architecture " src="https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_Architecture.png" />
+  <br>
+## ER Diagram
+<img width="300" alt="er" src="https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_ER_Diagram.png" />
+  <br>
+
 ## Course Deliverables
 
 ## Presentations (Sprint Reviews)
