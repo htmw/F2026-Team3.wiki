@@ -143,10 +143,36 @@ flowchart LR
 # Diagrams
 ## Architecture Diagram
 
+```mermaid
+flowchart LR
+    student(["🎓 Student"])
+    advisor(["🧑‍🏫 Faculty advisor"])
+    admin(["🛠️ Administrator"])
+
+    subgraph acadmate["Acadmate"]
+        spa["Web app (SPA)<br/>React + Vite"]
+        api["Acadmate API<br/>FastAPI · /api/v1"]
+        db[("PostgreSQL")]
+        spa -- "JSON over HTTPS<br/>session cookie" --> api
+        api -- "SQLAlchemy" --> db
+    end
+
+    student --> spa
+    advisor --> spa
+    admin --> spa
+
+    api -- "AI answers<br/>(only if key set)" --> claude["Anthropic API<br/>Claude Opus 5.5"]
+    api -- "invites, resets,<br/>notices" --> smtp["School SMTP server"]
+    api -- "OAuth connect" --> oauth["Google / Microsoft<br/>calendar OAuth"]
+    cal["Google / Outlook<br/>calendar apps"] -- "subscribe to .ics feed" --> api
+    sis["Student information system<br/>(CSV export)"] -- "courses, enrollments,<br/>grades CSV" --> api
+    bi["Reporting tools"] -- "Bearer API key<br/>reports:read" --> api
+```
 
 
 
   <br/>
+
 ## ER Diagram
 
 | Notation | Meaning |
