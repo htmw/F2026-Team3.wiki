@@ -438,7 +438,7 @@ b) [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/F2026
 
 ### Sprint 1
 
-a) [Watch Deliverable 2 Presentation Video](https://) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Presentaions/) <br/>
+a) [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=BbwzGKvW8Xc) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Presentaions/) <br/>
 b) [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Presentaions/AcadMate_Sprint1_Presentation.pdf) | [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Presentaions/AcadMate_Sprint1_Presentation.pptx)
 
 ## Sprint Burndown Charts and Completed Tasks
@@ -448,11 +448,8 @@ b) [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/F2026
 
 ## Retrospectives
 [Sprint 0 Retrospectives](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Retrospectives/sprint%200%20retrospective.png) <br/>
-[Watch Sprint 1 Retrospective](https://) | [Download mp4 File](https://github.com/htmw/STARLABS/blob/main/Documents/Videos/Retrospectives/KneeVision%20-%20Sprint%201%20Retrospective.mp4)
+[Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=quwdIvxWyl4) | [Download mp4 File](https://github.com/htmw/STARLABS/blob/main/Documents/Videos/Retrospectives/KneeVision%20-%20Sprint%201%20Retrospective.mp4)
 
-## Sprint Planning
-[Watch Sprint 1 Planning Video](https://) | [Download mp4 File](https://github.com/htmw/STARLABS/blob/main/Documents/Videos/Planning/KneeVision%20-%20Sprint%201%20Planning.mp4)<br/>
-[Watch Sprint 2 Planning Video](https://) | [Download mp4/zip File](https://github.com/htmw/STARLABS/blob/main/Documents/Videos/Planning/KneeVision%20-%20Sprint%202%20Planning.mp4)
 
 # Product User Stories and Acceptance Criteria
 
