@@ -462,6 +462,13 @@ b) [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/F2026
 ## Team Working Agreement
 [Team Working Agreement PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Team%20Agremment/Team-Working-Agreement.pdf) | [Download Team Working Agreement](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Team%20Agremment/Team-Working-Agreement.docx)
 
+# Project Artifacts
+
+Context Diagram (https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_User_Stories_13.pdf) <br/>
+State Diagram (https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_User_Stories_13.pdf) <br/>
+Sequence Diagram (https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_User_Stories_13.pdf) <br/>
+Class Diagram (https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_User_Stories_13.pdf) <br/>
+
 ## Product Personas
 
 
