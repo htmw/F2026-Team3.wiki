@@ -464,10 +464,10 @@ b) [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/F2026
 
 # Project Artifacts
 
-Context Diagram (https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_User_Stories_13.pdf) <br/>
-State Diagram (https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_User_Stories_13.pdf) <br/>
-Sequence Diagram (https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_User_Stories_13.pdf) <br/>
-Class Diagram (https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_User_Stories_13.pdf) <br/>
+[Context Diagram] (https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_Context_Diagram.png) <br/>
+[State Diagram] (https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_State_Diagram.png) <br/>
+[Sequence Diagram] (https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_Sequence_Diagram.png) <br/>
+[Class Diagram] (https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_Class_Diagram.png) <br/>
 
 ## Product Personas
 
