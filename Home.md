@@ -441,6 +441,16 @@ b) [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/F2026
 a) [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=BbwzGKvW8Xc) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Presentaions/AI%20Academic%20Advisement%20Sprint1.mp4) <br/>
 b) [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Presentaions/AcadMate_Sprint1_Presentation.pdf) | [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Presentaions/AcadMate_Sprint1_Presentation.pptx)
 
+### Sprint 2
+
+a) [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=xpotyJwqRiQ) | [Click here to download mp4 File] <br/>
+b) [View Deliverable 3 Presentation Slides as PDF] | [Download Deliverable 2 Presentation Slides as PowerPoint]
+
+## Sprint Planning
+
+a) [Watch Sprint 2 Planning Video] | [Click here to download mp4 File] <br/>
+b) [Watch Sprint 3 Planning Video](https://www.youtube.com/watch?v=Wy8U2pqgI1Q) | [Click here to download mp4 File] <br/>
+
 ## Sprint Burndown Charts and Completed Tasks
 
 [Sprint 0 Completed Tasks](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/jira/Sprint0%20task%20completion.png)<br/>
@@ -448,7 +458,8 @@ b) [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/F2026
 
 ## Retrospectives
 [Sprint 0 Retrospectives](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Retrospectives/sprint%200%20retrospective.png) <br/>
-[Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=quwdIvxWyl4) | [Download mp4 File](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Retrospectives/video1275820931.mp4)
+[Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=quwdIvxWyl4) | [Download mp4 File](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Retrospectives/video1275820931.mp4) <br/>
+[Watch Sprint 2 Retrospective](https://www.youtube.com/watch?v=J027pw-TVeY) | [Download mp4 File]
 
 
 # Product User Stories and Acceptance Criteria
