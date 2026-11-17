@@ -454,7 +454,8 @@ b) [Watch Sprint 3 Planning Video](https://www.youtube.com/watch?v=Wy8U2pqgI1Q) 
 ## Sprint Burndown Charts and Completed Tasks
 
 [Sprint 0 Completed Tasks](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/jira/Sprint0%20task%20completion.png)<br/>
-[Sprint 1 Burndown Chart](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Burndown%20chart/sprint%201%20burndown.png)
+[Sprint 1 Burndown Chart](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Burndown%20chart/sprint%201%20burndown.png) <br/>
+[Sprint 2 Burndown Chart](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Burndown%20chart/Sprint%202%20Burndown.png)
 
 ## Retrospectives
 [Sprint 0 Retrospectives](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Retrospectives/sprint%200%20retrospective.png) <br/>
