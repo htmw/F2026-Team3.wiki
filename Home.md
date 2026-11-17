@@ -444,7 +444,8 @@ b) [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/F2026
 ### Sprint 2
 
 a) [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=xpotyJwqRiQ) | [Click here to download mp4 File] <br/>
-b) [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Presentaions/AcadMate_Sprint_2_Presentation.pdf) | [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Presentaions/AcadMate_Sprint_2_Presentation.pptx)
+b) [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Presentaions/AcadMate_Sprint_2_Presentation.pdf) | [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Presentaions/AcadMate_Sprint_2_Presentation.pptx)<br/>
+[View Sprint 2 Demo Video](https://www.youtube.com/watch?v=Be1fnvx97ns)
 
 ## Sprint Planning
 
