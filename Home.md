@@ -444,7 +444,7 @@ b) [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/F2026
 ### Sprint 2
 
 a) [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=xpotyJwqRiQ) | [Click here to download mp4 File] <br/>
-b) [View Deliverable 3 Presentation Slides as PDF] | [Download Deliverable 2 Presentation Slides as PowerPoint]
+b) [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Presentaions/AcadMate_Sprint_2_Presentation.pdf) | [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Presentaions/AcadMate_Sprint_2_Presentation.pptx)
 
 ## Sprint Planning
 
@@ -464,11 +464,13 @@ b) [Watch Sprint 3 Planning Video](https://www.youtube.com/watch?v=Wy8U2pqgI1Q) 
 
 # Product User Stories and Acceptance Criteria
 
-[View Sprint 1 User Stories as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_User_Stories_13.pdf) | [Download as Excel Workbook](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Github%20wiki%20page/Acadmate_User_Stories_13.xlsx)
+[View Sprint 1 User Stories as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_User_Stories_13.pdf) | [Download Sprint 1 User Stories as Excel Workbook](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Github%20wiki%20page/Acadmate_User_Stories_13.xlsx) <br/>
+[View Sprint 2 User Stories as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/AcadMate_Sprint2_User_Stories.pdf) | [Download Sprint 2 User Stories as Excel Workbook](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Github%20wiki%20page/AcadMate_Sprint2_User_Stories.xlsx)
 
 # Application Test Cases
 
-[View Test Cases as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_Test_Cases_15.pdf) | [Download as Excel Workbook](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Github%20wiki%20page/Acadmate_Test_Cases_15.xlsx)
+[View Sprint 1 Test Cases as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_Test_Cases_15.pdf) | [Download Sprint 1 Test Cases as Excel Workbook](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Github%20wiki%20page/Acadmate_Test_Cases_15.xlsx) <br/>
+[View Sprint 2 Test Cases as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/AcadMate_Sprint2_Test_Cases.pdf) | [Download Sprint 2 Test Cases as Excel Workbook](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/AcadMate_Sprint2_Test_Cases.xlsx)
 
 ## Team Working Agreement
 [Team Working Agreement PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Team%20Agremment/Team-Working-Agreement.pdf) | [Download Team Working Agreement](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Team%20Agremment/Team-Working-Agreement.docx)
