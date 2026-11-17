@@ -450,7 +450,7 @@ b) [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/F2026
 ## Sprint Planning
 
 a) [Watch Sprint 2 Planning Video] | [Click here to download mp4 File] <br/>
-b) [Watch Sprint 3 Planning Video](https://www.youtube.com/watch?v=Wy8U2pqgI1Q) | [Click here to download mp4 File] <br/>
+b) [Watch Sprint 3 Planning Video](https://www.youtube.com/watch?v=Wy8U2pqgI1Q) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Sprint%20Planning/sprint%203%20planning.mp4) <br/>
 
 ## Sprint Burndown Charts and Completed Tasks
 
@@ -461,7 +461,7 @@ b) [Watch Sprint 3 Planning Video](https://www.youtube.com/watch?v=Wy8U2pqgI1Q) 
 ## Retrospectives
 [Sprint 0 Retrospectives](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Retrospectives/sprint%200%20retrospective.png) <br/>
 [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=quwdIvxWyl4) | [Download mp4 File](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Retrospectives/video1275820931.mp4) <br/>
-[Watch Sprint 2 Retrospective](https://www.youtube.com/watch?v=J027pw-TVeY) | [Download mp4 File]
+[Watch Sprint 2 Retrospective](https://www.youtube.com/watch?v=J027pw-TVeY) | [Download mp4 File](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Retrospectives/Sprint2%20retrospective.mp4)
 
 
 # Product User Stories and Acceptance Criteria
