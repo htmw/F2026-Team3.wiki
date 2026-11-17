@@ -439,7 +439,8 @@ b) [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/F2026
 ### Sprint 1
 
 a) [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=BbwzGKvW8Xc) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Presentaions/AI%20Academic%20Advisement%20Sprint1.mp4) <br/>
-b) [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Presentaions/AcadMate_Sprint1_Presentation.pdf) | [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Presentaions/AcadMate_Sprint1_Presentation.pptx)
+b) [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Presentaions/AcadMate_Sprint1_Presentation.pdf) | [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Presentaions/AcadMate_Sprint1_Presentation.pptx) <br/>
+[View Sprint 1 Demo Video](https://www.youtube.com/watch?v=_Iuxf40Hbtk)
 
 ### Sprint 2
 
