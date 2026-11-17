@@ -449,40 +449,40 @@ b) [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/F2026
 
 ## Sprint Planning
 
-a) [Watch Sprint 2 Planning Video] | [Click here to download mp4 File] <br/>
-b) [Watch Sprint 3 Planning Video](https://www.youtube.com/watch?v=Wy8U2pqgI1Q) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Sprint%20Planning/sprint%203%20planning.mp4) <br/>
+* [Watch Sprint 2 Planning Video] | [Click here to download mp4 File] <br/>
+* [Watch Sprint 3 Planning Video](https://www.youtube.com/watch?v=Wy8U2pqgI1Q) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Sprint%20Planning/sprint%203%20planning.mp4) <br/>
 
 ## Sprint Burndown Charts and Completed Tasks
 
-[Sprint 0 Completed Tasks](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/jira/Sprint0%20task%20completion.png)<br/>
-[Sprint 1 Burndown Chart](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Burndown%20chart/sprint%201%20burndown.png) <br/>
-[Sprint 2 Burndown Chart](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Burndown%20chart/Sprint%202%20Burndown.png)
+* [Sprint 0 Completed Tasks](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/jira/Sprint0%20task%20completion.png)<br/>
+* [Sprint 1 Burndown Chart](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Burndown%20chart/sprint%201%20burndown.png) <br/>
+* [Sprint 2 Burndown Chart](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Burndown%20chart/Sprint%202%20Burndown.png)
 
 ## Retrospectives
-[Sprint 0 Retrospectives](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Retrospectives/sprint%200%20retrospective.png) <br/>
-[Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=quwdIvxWyl4) | [Download mp4 File](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Retrospectives/video1275820931.mp4) <br/>
-[Watch Sprint 2 Retrospective](https://www.youtube.com/watch?v=J027pw-TVeY) | [Download mp4 File](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Retrospectives/Sprint2%20retrospective.mp4)
+* [Sprint 0 Retrospectives](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Retrospectives/sprint%200%20retrospective.png) <br/>
+* [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=quwdIvxWyl4) | [Download mp4 File](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Retrospectives/video1275820931.mp4) <br/>
+* [Watch Sprint 2 Retrospective](https://www.youtube.com/watch?v=J027pw-TVeY) | [Download mp4 File](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Retrospectives/Sprint2%20retrospective.mp4)
 
 
 # Product User Stories and Acceptance Criteria
 
-[View Sprint 1 User Stories as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_User_Stories_13.pdf) | [Download Sprint 1 User Stories as Excel Workbook](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Github%20wiki%20page/Acadmate_User_Stories_13.xlsx) <br/>
-[View Sprint 2 User Stories as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/AcadMate_Sprint2_User_Stories.pdf) | [Download Sprint 2 User Stories as Excel Workbook](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Github%20wiki%20page/AcadMate_Sprint2_User_Stories.xlsx)
+* [View Sprint 1 User Stories as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_User_Stories_13.pdf) | [Download Sprint 1 User Stories as Excel Workbook](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Github%20wiki%20page/Acadmate_User_Stories_13.xlsx) <br/>
+* [View Sprint 2 User Stories as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/AcadMate_Sprint2_User_Stories.pdf) | [Download Sprint 2 User Stories as Excel Workbook](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Github%20wiki%20page/AcadMate_Sprint2_User_Stories.xlsx)
 
 # Application Test Cases
 
-[View Sprint 1 Test Cases as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_Test_Cases_15.pdf) | [Download Sprint 1 Test Cases as Excel Workbook](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Github%20wiki%20page/Acadmate_Test_Cases_15.xlsx) <br/>
-[View Sprint 2 Test Cases as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/AcadMate_Sprint2_Test_Cases.pdf) | [Download Sprint 2 Test Cases as Excel Workbook](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/AcadMate_Sprint2_Test_Cases.xlsx)
+* [View Sprint 1 Test Cases as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_Test_Cases_15.pdf) | [Download Sprint 1 Test Cases as Excel Workbook](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Github%20wiki%20page/Acadmate_Test_Cases_15.xlsx) <br/>
+* [View Sprint 2 Test Cases as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/AcadMate_Sprint2_Test_Cases.pdf) | [Download Sprint 2 Test Cases as Excel Workbook](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/AcadMate_Sprint2_Test_Cases.xlsx)
 
 ## Team Working Agreement
 [Team Working Agreement PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Team%20Agremment/Team-Working-Agreement.pdf) | [Download Team Working Agreement](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Team%20Agremment/Team-Working-Agreement.docx)
 
 # Project Artifacts
 
-[Context Diagram](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_Context_Diagram.png) <br/>
-[State Diagram](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_State_Diagram.png) <br/>
-[Sequence Diagram](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_Sequence_Diagram.png) <br/>
-[Class Diagram](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_Class_Diagram.png) <br/>
+1. [Context Diagram](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_Context_Diagram.png) <br/>
+2. [State Diagram](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_State_Diagram.png) <br/>
+3. [Sequence Diagram](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_Sequence_Diagram.png) <br/>
+4. [Class Diagram](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_Class_Diagram.png) <br/>
 
 ## Product Personas
 
