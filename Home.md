@@ -17,7 +17,9 @@ AcadMate is an AI-Powered Personalized Academic Advisement System that helps stu
 
 ## Team Members
 
-|||
+
+
+| | | |
 |:---:|:---:|:---:|
 | <img src="https://github.com/user-attachments/assets/d8f251b0-f0ca-48e7-8716-5c17cb86e892" width="150"> <br>**Tafadzwa Nhesvure**<br>Product Owner/ AI/ML Developer|<img src="https://github.com/user-attachments/assets/21a4ae72-82e3-4966-9599-392da14e8bf3" width="150"><br>**Pranali Dukhande**<br>SrumMaster/ Backend Devloper | <img src="https://github.com/user-attachments/assets/61d7915f-6721-4126-bfce-5602f3a802a2" width="150"><br>**Datta Vardhan Reddy Kontham**<br>Database Manger/Backend Devloper |
 | <img src="https://github.com/user-attachments/assets/dc8ce8ba-c31b-4a27-97d5-e42830c0b9be" width="150"><br>**Pragnan Chintu Gulivindala**<br>Tester| <img src="https://github.com/user-attachments/assets/fbda8042-9665-40b6-90c1-bbe1bafeb9a7" width="150"><br>**Liangxian Li**<br>Backend Devloper | <img src="https://github.com/user-attachments/assets/e4ef4835-27f3-4367-aa13-71d124476c76" width="150"><br>**Lyno Chihwehwete**<br>Frontend Devloper/LLM Devloper|
