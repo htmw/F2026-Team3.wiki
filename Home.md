@@ -498,3 +498,24 @@ b) [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/F2026
 | <img src="https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Personas/thumb-advisor.png" width="90"/><br/>**Elena Sterling**<br/>Academic Advisor, Age 38 | **Education:** M.Ed., Higher Education Counseling<br/>**Hometown:** Denver, CO<br/>**Family:** Married, two children<br/>**Occupation:** Academic Advisor, Student Success Office | *"I want to support my students before they fall behind."* | • Monitor assigned students<br/>• Prioritize students needing intervention<br/>• Review risk explanations and recommendations<br/>• Record interventions and follow-up | • Large advising caseloads<br/>• Manual review of multiple data sources<br/>• Limited time for proactive outreach |
 | <img src="https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Personas/thumb-administrator.png"  width="90"/><br/>**Leo Mercer**<br/>Administrator, Age 45 | **Education:** MBA, Information Systems<br/>**Hometown:** Chicago, IL<br/>**Family:** Married<br/>**Occupation:** Director of Academic Systems | *"I want a safe, reliable system that improves student outcomes."* | • Manage users, roles and resources<br/>• Maintain approved advising content<br/>• Monitor system usage and outcomes<br/>• Support governance and auditability | • Data privacy and access control<br/>• Consistency of advising information<br/>• Responsible use of AI |
 
+## Application Manuals
+
+### User Manual
+
+1. [View User Manual as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/AcadMate%20User%20Manual.pdf)
+2. [Download User Manual as Word Document](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/AcadMate%20User%20Manual.docx)
+
+### Deployment Manual
+
+1. [View Deployment Manual as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/AcadMate%20Deployment%20Manual.pdf)
+2. [Download Deployment Manual as Word Document](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/AcadMate%20Deployment%20Manual.docx)
+
+### API Documentation
+
+1. [View API Documentation as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/AcadMate%20API%20Reference.pdf)
+2. [Download API Documentation as Word Document](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/AcadMate%20API%20Reference.docx)
+
+### AcadMate Technical Paper
+
+1. [View Technical Paper as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/AcadMate_Technical_Paper.pdf)
+2. [Download Technical Paper as Word Document](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/AcadMate_Technical_Paper.docx)
