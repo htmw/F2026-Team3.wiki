@@ -482,7 +482,7 @@ b) [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/F2026
 
 ## Sprint Planning
 
-* [Watch Sprint 2 Planning Video](https://www.youtube.com/watch?v=YZCaPvA02cc)  <br/>
+* [Watch Sprint 2 Planning Video](https://www.youtube.com/watch?v=YZCaPvA02cc) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Sprint%20Planning/sprint%203%20planning.mp4)  <br/>
 * [Watch Sprint 3 Planning Video](https://www.youtube.com/watch?v=Wy8U2pqgI1Q) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Sprint%20Planning/sprint%203%20planning.mp4) <br/>
 
 ## Sprint Burndown Charts and Completed Tasks
