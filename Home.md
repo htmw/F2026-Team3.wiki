@@ -466,13 +466,19 @@ b) [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/F2026
 
 a) [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=BbwzGKvW8Xc) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Presentaions/AI%20Academic%20Advisement%20Sprint1.mp4) <br/>
 b) [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Presentaions/AcadMate_Sprint1_Presentation.pdf) | [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Presentaions/AcadMate_Sprint1_Presentation.pptx) <br/>
-[View Sprint 1 Demo Video](https://www.youtube.com/watch?v=_Iuxf40Hbtk)
+[View Sprint 1 Demo Video](https://www.youtube.com/watch?v=_Iuxf40Hbtk) | [Download Sprint 1 Demo Video]()
 
 ### Sprint 2
 
 a) [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=xpotyJwqRiQ)  <br/>
 b) [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Presentaions/AcadMate_Sprint_2_Presentation.pdf) | [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Presentaions/AcadMate_Sprint_2_Presentation.pptx)<br/>
-   [View Sprint 2 Demo Video](https://www.youtube.com/watch?v=Be1fnvx97ns)
+   [View Sprint 2 Demo Video](https://www.youtube.com/watch?v=Be1fnvx97ns) | [Download Sprint 2 Demo Video]()
+
+### Sprint 3
+
+a) [Watch Deliverable 4 Presentation Video](https://www.youtube.com/watch?v=qpW5CtEylJ4) | [Download sprint 3 Presentation Video](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Presentaions/AI%20Academic%20Advisement%20Sprint%203.mp4) <br/>
+b) [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Presentaions/AcadMate%20%C2%B7%20Sprint%203%20Presentation.pdf) | [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Presentaions/AcadMate%20%C2%B7%20Sprint%203%20Presentation.pptx)<br/>
+   [View Sprint 3 Demo Video](https://www.youtube.com/watch?v=8t8vltOei2U) | [Download Sprint 3 Demo Video](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Presentaions/Sprint%203%20Demo.mp4)
 
 ## Sprint Planning
 
@@ -483,7 +489,8 @@ b) [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/F2026
 
 * [Sprint 0 Completed Tasks](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/jira/Sprint0%20task%20completion.png)<br/>
 * [Sprint 1 Burndown Chart](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Burndown%20chart/sprint%201%20burndown.png) <br/>
-* [Sprint 2 Burndown Chart](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Burndown%20chart/Sprint%202%20Burndown.png)
+* [Sprint 2 Burndown Chart](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Burndown%20chart/Sprint%202%20Burndown.png)<br/>
+* [Sprint 3 Burndown Chart](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Burndown%20chart/sprint%203%20burndown.png)
 
 ## Retrospectives
 * [Sprint 0 Retrospectives](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Retrospectives/sprint%200%20retrospective.png) <br/>
