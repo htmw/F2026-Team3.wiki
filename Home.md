@@ -430,6 +430,28 @@ erDiagram
     }
 ```
 
+## Application Manuals
+
+### User Manual
+
+1. [View User Manual as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/AcadMate%20User%20Manual.pdf)
+2. [Download User Manual as Word Document](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/AcadMate%20User%20Manual.docx)
+
+### Deployment Manual
+
+1. [View Deployment Manual as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/AcadMate%20Deployment%20Manual.pdf)
+2. [Download Deployment Manual as Word Document](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/AcadMate%20Deployment%20Manual.docx)
+
+### API Documentation
+
+1. [View API Documentation as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/AcadMate%20API%20Reference.pdf)
+2. [Download API Documentation as Word Document](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/AcadMate%20API%20Reference.docx)
+
+### AcadMate Technical Paper
+
+1. [View Technical Paper as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/AcadMate_Technical_Paper.pdf)
+2. [Download Technical Paper as Word Document](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/AcadMate_Technical_Paper.docx)
+
 
 ## Course Deliverables
 
@@ -466,18 +488,21 @@ b) [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/F2026
 ## Retrospectives
 * [Sprint 0 Retrospectives](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Retrospectives/sprint%200%20retrospective.png) <br/>
 * [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=quwdIvxWyl4) | [Download mp4 File](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Retrospectives/video1275820931.mp4) <br/>
-* [Watch Sprint 2 Retrospective](https://www.youtube.com/watch?v=J027pw-TVeY) | [Download mp4 File](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Retrospectives/Sprint2%20retrospective.mp4)
+* [Watch Sprint 2 Retrospective](https://www.youtube.com/watch?v=J027pw-TVeY) | [Download mp4 File](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Retrospectives/Sprint2%20retrospective.mp4) <br/>
+* [Watch Sprint 3 Retrospective](https://www.youtube.com/watch?v=vtsMfqHf2z4) | [Download mp4 File](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Presentaions/Sprint%203%20Retrospective.mp4)
 
 
 # Product User Stories and Acceptance Criteria
 
 * [View Sprint 1 User Stories as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_User_Stories_13.pdf) | [Download Sprint 1 User Stories as Excel Workbook](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Github%20wiki%20page/Acadmate_User_Stories_13.xlsx) <br/>
-* [View Sprint 2 User Stories as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/AcadMate_Sprint2_User_Stories.pdf) | [Download Sprint 2 User Stories as Excel Workbook](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Github%20wiki%20page/AcadMate_Sprint2_User_Stories.xlsx)
+* [View Sprint 2 User Stories as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/AcadMate_Sprint2_User_Stories.pdf) | [Download Sprint 2 User Stories as Excel Workbook](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Github%20wiki%20page/AcadMate_Sprint2_User_Stories.xlsx)<br/>
+* [View Sprint 3 User Stories as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/AcadMate_Sprint3_User_Stories.pdf) | [Download Sprint 3 User Stories as Excel Workbook](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Github%20wiki%20page/AcadMate_Sprint3_User_Stories.xlsx)
 
 # Application Test Cases
 
 * [View Sprint 1 Test Cases as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/Acadmate_Test_Cases_15.pdf) | [Download Sprint 1 Test Cases as Excel Workbook](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Github%20wiki%20page/Acadmate_Test_Cases_15.xlsx) <br/>
-* [View Sprint 2 Test Cases as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/AcadMate_Sprint2_Test_Cases.pdf) | [Download Sprint 2 Test Cases as Excel Workbook](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/AcadMate_Sprint2_Test_Cases.xlsx)
+* [View Sprint 2 Test Cases as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/AcadMate_Sprint2_Test_Cases.pdf) | [Download Sprint 2 Test Cases as Excel Workbook](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/AcadMate_Sprint2_Test_Cases.xlsx) <br/>
+* [View Sprint 3 Test Cases as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Github%20wiki%20page/AcadMate_Sprint3_Test_Cases.pdf) | [Download Sprint 3 Test Cases as Excel Workbook](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Github%20wiki%20page/AcadMate_Sprint3_Test_Cases.xlsx)
 
 ## Team Working Agreement
 [Team Working Agreement PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Team%20Agremment/Team-Working-Agreement.pdf) | [Download Team Working Agreement](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/Team%20Agremment/Team-Working-Agreement.docx)
@@ -498,24 +523,3 @@ b) [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/F2026
 | <img src="https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Personas/thumb-advisor.png" width="90"/><br/>**Elena Sterling**<br/>Academic Advisor, Age 38 | **Education:** M.Ed., Higher Education Counseling<br/>**Hometown:** Denver, CO<br/>**Family:** Married, two children<br/>**Occupation:** Academic Advisor, Student Success Office | *"I want to support my students before they fall behind."* | • Monitor assigned students<br/>• Prioritize students needing intervention<br/>• Review risk explanations and recommendations<br/>• Record interventions and follow-up | • Large advising caseloads<br/>• Manual review of multiple data sources<br/>• Limited time for proactive outreach |
 | <img src="https://github.com/htmw/F2026-Team3/blob/main/Doumentation/Personas/thumb-administrator.png"  width="90"/><br/>**Leo Mercer**<br/>Administrator, Age 45 | **Education:** MBA, Information Systems<br/>**Hometown:** Chicago, IL<br/>**Family:** Married<br/>**Occupation:** Director of Academic Systems | *"I want a safe, reliable system that improves student outcomes."* | • Manage users, roles and resources<br/>• Maintain approved advising content<br/>• Monitor system usage and outcomes<br/>• Support governance and auditability | • Data privacy and access control<br/>• Consistency of advising information<br/>• Responsible use of AI |
 
-## Application Manuals
-
-### User Manual
-
-1. [View User Manual as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/AcadMate%20User%20Manual.pdf)
-2. [Download User Manual as Word Document](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/AcadMate%20User%20Manual.docx)
-
-### Deployment Manual
-
-1. [View Deployment Manual as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/AcadMate%20Deployment%20Manual.pdf)
-2. [Download Deployment Manual as Word Document](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/AcadMate%20Deployment%20Manual.docx)
-
-### API Documentation
-
-1. [View API Documentation as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/AcadMate%20API%20Reference.pdf)
-2. [Download API Documentation as Word Document](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/AcadMate%20API%20Reference.docx)
-
-### AcadMate Technical Paper
-
-1. [View Technical Paper as PDF](https://github.com/htmw/F2026-Team3/blob/main/Doumentation/AcadMate_Technical_Paper.pdf)
-2. [Download Technical Paper as Word Document](https://github.com/htmw/F2026-Team3/raw/main/Doumentation/AcadMate_Technical_Paper.docx)
